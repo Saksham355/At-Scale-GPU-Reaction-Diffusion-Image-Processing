@@ -1,0 +1,34 @@
+Verification: CPU/GPU max absolute error after 20 steps = 2.98023e-07 (limit 0.0001)
+Batch input directory: data/inputs
+Batch input count: 24
+Backend: gpu
+Preset: stripes
+Steps per image: 300
+[1/24] pattern_01.png: 1024x1024, Apple M4 Max, 0.099s, mean V=0.032
+[2/24] pattern_02.png: 1024x1024, Apple M4 Max, 0.082s, mean V=0.032
+[3/24] pattern_03.png: 1024x1024, Apple M4 Max, 0.068s, mean V=0.031
+[4/24] pattern_04.png: 1024x1024, Apple M4 Max, 0.070s, mean V=0.033
+[5/24] pattern_05.png: 1024x1024, Apple M4 Max, 0.060s, mean V=0.030
+[6/24] pattern_06.png: 1024x1024, Apple M4 Max, 0.072s, mean V=0.032
+[7/24] pattern_07.png: 1024x1024, Apple M4 Max, 0.108s, mean V=0.030
+[8/24] pattern_08.png: 1024x1024, Apple M4 Max, 0.092s, mean V=0.027
+[9/24] pattern_09.png: 1024x1024, Apple M4 Max, 0.098s, mean V=0.029
+[10/24] pattern_10.png: 1024x1024, Apple M4 Max, 0.098s, mean V=0.031
+[11/24] pattern_11.png: 1024x1024, Apple M4 Max, 0.097s, mean V=0.027
+[12/24] pattern_12.png: 1024x1024, Apple M4 Max, 0.080s, mean V=0.031
+[13/24] pattern_13.png: 1024x1024, Apple M4 Max, 0.065s, mean V=0.029
+[14/24] pattern_14.png: 1024x1024, Apple M4 Max, 0.072s, mean V=0.028
+[15/24] pattern_15.png: 1024x1024, Apple M4 Max, 0.090s, mean V=0.030
+[16/24] pattern_16.png: 1024x1024, Apple M4 Max, 0.101s, mean V=0.032
+[17/24] pattern_17.png: 1024x1024, Apple M4 Max, 0.078s, mean V=0.031
+[18/24] pattern_18.png: 1024x1024, Apple M4 Max, 0.067s, mean V=0.031
+[19/24] pattern_19.png: 1024x1024, Apple M4 Max, 0.074s, mean V=0.029
+[20/24] pattern_20.png: 1024x1024, Apple M4 Max, 0.095s, mean V=0.030
+[21/24] pattern_21.png: 1024x1024, Apple M4 Max, 0.088s, mean V=0.029
+[22/24] pattern_22.png: 1024x1024, Apple M4 Max, 0.073s, mean V=0.028
+[23/24] pattern_23.png: 1024x1024, Apple M4 Max, 0.067s, mean V=0.028
+[24/24] pattern_24.png: 1024x1024, Apple M4 Max, 0.062s, mean V=0.029
+Batch complete: 24 input images in one execution
+Total cell updates: 7549747200
+Total simulation seconds: 1.954
+Manifest: artifacts/batch-metal/manifest.csv
